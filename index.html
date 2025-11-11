@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti, Mi Amor 💝</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel">
+        const { useState } = React;
+        
+        const Heart = (props) => (
+            <svg {...props} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+            </svg>
+        );
+        
+        const Sparkles = (props) => (
+            <svg {...props} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                <path d="M5 3v4"/>
+                <path d="M19 17v4"/>
+                <path d="M3 5h4"/>
+                <path d="M17 19h4"/>
+            </svg>
+        );
+        
+        const Mail = (props) => (
+            <svg {...props} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+        );
+        
+        const MessageCircle = (props) => (
+            <svg {...props} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+            </svg>
+        );
+        
+        const Star = (props) => (
+            <svg {...props} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+        );
+        
+        const Flower2 = (props) => (
+            <svg {...props} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M12 7.5a4.5 4.5 0 1 1 4.5 4.5M12 7.5A4.5 4.5 0 1 0 7.5 12M12 7.5V9m-4.5 3a4.5 4.5 0 1 0 4.5 4.5M7.5 12H9m7.5 0a4.5 4.5 0 1 1-4.5 4.5m4.5-4.5H15m-3 4.5V15"/>
+                <circle cx="12" cy="12" r="3"/>
+                <path d="m8 16 1.5-1.5"/>
+                <path d="M14.5 9.5 16 8"/>
+                <path d="m8 8 1.5 1.5"/>
+                <path d="M14.5 14.5 16 16"/>
+            </svg>
+        );
+
+        const RomanticEnvelopes = () => {
+          const [openEnvelope, setOpenEnvelope] = useState(null);
+
+          const envelopes = [
+            {
+              id: 1,
+              icon: Heart,
+              color: 'from-pink-400 to-rose-500',
+              emoji: '💖',
+              poem: 'En cada latido de mi corazón,\nresuena tu nombre con pasión.\nEres la luz que ilumina mi ser,\nmi razón de sonreír al amanecer.'
+            },
+            {
+              id: 2,
+              icon: Sparkles,
+              color: 'from-purple-400 to-pink-500',
+              emoji: '✨',
+              poem: 'Como estrellas en la noche brillante,\ntu sonrisa me hace vibrante.\nCada momento a tu lado es mágico,\nun sentimiento profundo y nostálgico.'
+            },
+            {
+              id: 3,
+              icon: Flower2,
+              color: 'from-red-400 to-pink-500',
+              emoji: '🌹',
+              poem: 'Eres la flor más hermosa del jardín,\ncon tu fragancia conquistas mi sentir.\nEn tus pétalos encuentro mi hogar,\ncontigo quiero siempre estar.'
+            },
+            {
+              id: 4,
+              icon: Star,
+              color: 'from-yellow-400 to-orange-500',
+              emoji: '⭐',
+              poem: 'Eres mi estrella guía en la oscuridad,\nme muestras el camino hacia la felicidad.\nBrillan tus ojos con intensidad,\nme enamoro más con cada eternidad.'
+            },
+            {
+              id: 5,
+              icon: MessageCircle,
+              color: 'from-blue-400 to-purple-500',
+              emoji: '💕',
+              poem: 'Cada palabra tuya es melodía,\nque alegra y llena mi vida día a día.\nTu voz es música celestial,\nque hace mi amor crecer sin final.'
+            },
+            {
+              id: 6,
+              icon: Mail,
+              color: 'from-rose-400 to-red-500',
+              emoji: '💌',
+              poem: 'Este mensaje viene del corazón,\npara decirte que eres mi mayor bendición.\nTe amo hoy, mañana y siempre más,\neres mi presente, mi futuro y mi paz.'
+            }
+          ];
+
+          const handleEnvelopeClick = (id) => {
+            setOpenEnvelope(openEnvelope === id ? null : id);
+          };
+
+          return (
+            <div className="min-h-screen bg-gradient-to-br from-pink-100 via-purple-100 to-rose-100 p-8">
+              <div className="max-w-6xl mx-auto">
+                <h1 className="text-5xl font-bold text-center mb-4 text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-purple-600 animate-pulse">
+                  Para Ti, Mi Amor 💝
+                </h1>
+                <p className="text-center text-gray-700 mb-12 text-lg italic">
+                  Haz clic en cada sobre para descubrir mi mensaje...
+                </p>
+                
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                  {envelopes.map((envelope) => {
+                    const Icon = envelope.icon;
+                    const isOpen = openEnvelope === envelope.id;
+                    
+                    return (
+                      <div key={envelope.id} className="relative" style={{perspective: '1000px'}}>
+                        <div
+                          onClick={() => handleEnvelopeClick(envelope.id)}
+                          className={`cursor-pointer transition-all duration-500 transform ${
+                            isOpen ? 'scale-105' : 'hover:scale-105'
+                          }`}
+                        >
+                          <div className={`relative w-full h-64 bg-gradient-to-br ${envelope.color} rounded-lg shadow-2xl overflow-hidden`}>
+                            <div className={`absolute inset-0 flex items-center justify-center transition-all duration-500 ${
+                              isOpen ? 'opacity-0 scale-50' : 'opacity-100 scale-100'
+                            }`}>
+                              <Icon className="w-16 h-16 text-white drop-shadow-lg" />
+                            </div>
+                            
+                            <div className={`absolute top-0 left-0 right-0 h-32 bg-white bg-opacity-30 transform origin-top transition-all duration-700`} style={{
+                              clipPath: 'polygon(0 0, 50% 60%, 100% 0)',
+                              transform: isOpen ? 'rotateX(180deg)' : 'rotateX(0deg)'
+                            }}></div>
+                            
+                            <div className={`absolute inset-4 bg-white rounded-lg shadow-inner transition-all duration-700 transform ${
+                              isOpen ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
+                            }`}>
+                              <div className="p-6 h-full flex flex-col items-center justify-center relative overflow-hidden">
+                                <div className="absolute inset-0 opacity-5" style={{
+                                  backgroundImage: 'repeating-linear-gradient(0deg, #000, #000 1px, transparent 1px, transparent 30px)'
+                                }}></div>
+                                
+                                <div className="text-6xl mb-4 animate-bounce">
+                                  {envelope.emoji}
+                                </div>
+                                
+                                <p className="text-gray-800 text-center font-serif leading-relaxed whitespace-pre-line text-sm italic">
+                                  {envelope.poem}
+                                </p>
+                              </div>
+                            </div>
+                            
+                            <div className="absolute top-4 right-4 w-12 h-12 bg-red-500 rounded-full flex items-center justify-center opacity-70">
+                              <Heart className="w-6 h-6 text-white" fill="white" />
+                            </div>
+                          </div>
+                        </div>
+                        
+                        <div className="text-center mt-4 text-gray-600 font-semibold">
+                          Sobre #{envelope.id}
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+                
+                {openEnvelope && (
+                  <div className="mt-12 text-center animate-fade-in">
+                    <p className="text-2xl text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-purple-600 font-bold">
+                      ¡Sigue descubriendo todos los sobres! 💗
+                    </p>
+                  </div>
+                )}
+              </div>
+            </div>
+          );
+        };
+
+        ReactDOM.render(<RomanticEnvelopes />, document.getElementById('root'));
+    </script>
+</body>
+</html>
+**IMPORTANTE:** Debes copiar TODO el código, no te saltes ninguna línea. El código empieza con `<!DOCTYPE html>` y termina con `</html>`
